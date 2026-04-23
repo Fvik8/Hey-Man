@@ -1,0 +1,11 @@
+@layer base {
+  :root {
+    --brand-ivory: #fdfcf5;
+    --brand-navy: #1e293b;
+    --brand-sky: #7dd3fc;
+    --brand-gray: #334155;
+    --brand-slate: #475569;
+  }
+}
+
+/* Конфигурация за CDN версията на Tailwind */
